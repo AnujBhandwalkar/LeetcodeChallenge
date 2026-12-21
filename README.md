@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1344-angle-between-hands-of-a-clock](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1390-four-divisors](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1390-four-divisors) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1492-the-kth-factor-of-n](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1492-the-kth-factor-of-n) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1492-the-kth-factor-of-n](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Hash Table
 |  |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1051-height-checker) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
