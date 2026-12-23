@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0242-valid-anagram) |
+| [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0468-validate-ip-address](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0468-validate-ip-address) |
 | [0520-detect-capital](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0520-detect-capital) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0242-valid-anagram) |
+| [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
 ## Linked List
 |  |
