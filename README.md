@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0468-validate-ip-address](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0468-validate-ip-address) |
 | [0520-detect-capital](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0520-detect-capital) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
+| [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1768-merge-strings-alternately) |
 | [1773-count-items-matching-a-rule](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1773-count-items-matching-a-rule) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0877-stone-game) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
+| [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
 | [1051-height-checker](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1390-four-divisors](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1390-four-divisors) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
+| [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Heap (Priority Queue)
 |  |
