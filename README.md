@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0468-validate-ip-address](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0468-validate-ip-address) |
 | [0520-detect-capital](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0520-detect-capital) |
+| [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0944-delete-columns-to-make-sorted](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0944-delete-columns-to-make-sorted) |
 | [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0242-valid-anagram](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [1051-height-checker](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1051-height-checker) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0728-self-dividing-numbers](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0728-self-dividing-numbers) |
 | [0877-stone-game](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0877-stone-game) |
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0162-find-peak-element) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0877-stone-game) |
