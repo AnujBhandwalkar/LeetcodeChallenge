@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0468-validate-ip-address](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0468-validate-ip-address) |
 | [0520-detect-capital](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0520-detect-capital) |
 | [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
 | [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
@@ -231,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0067-add-binary) |
+## Sliding Window
+|  |
+| ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
 <!---LeetCode Topics End-->
