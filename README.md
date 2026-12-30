@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1859-sorting-the-sentence) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2390-removing-stars-from-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2390-removing-stars-from-a-string) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1816-truncate-sentence) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2678-number-of-senior-citizens](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2678-number-of-senior-citizens) |
 | [3151-special-array-i](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3151-special-array-i) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
 | [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3842-toggle-light-bulbs](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
@@ -205,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0299-bulls-and-cows](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0299-bulls-and-cows) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
