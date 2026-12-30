@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0066-plus-one) |
 | [0162-find-peak-element](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0539-minimum-time-difference](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0539-minimum-time-difference) |
@@ -241,4 +242,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0438-find-all-anagrams-in-a-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
