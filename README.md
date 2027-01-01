@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0053-maximum-subarray) |
 | [0877-stone-game](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1025-divisor-game) |
 ## Brainteaser
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0041-first-missing-positive) |
+| [0053-maximum-subarray](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0066-plus-one) |
 | [0162-find-peak-element](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0217-contains-duplicate) |
@@ -246,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0238-product-of-array-except-self) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
