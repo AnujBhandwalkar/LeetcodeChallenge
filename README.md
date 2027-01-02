@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1768-merge-strings-alternately) |
 | [1773-count-items-matching-a-rule](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1773-count-items-matching-a-rule) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1812-determine-color-of-a-chessboard-square) |
 | [1816-truncate-sentence](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1816-truncate-sentence) |
 | [1859-sorting-the-sentence](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1859-sorting-the-sentence) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/0575-distribute-candies) |
 | [1002-find-common-characters](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1002-find-common-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3842-toggle-light-bulbs](https://github.com/AnujBhandwalkar/LeetcodeChallenge/tree/master/3842-toggle-light-bulbs) |
